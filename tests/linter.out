@@ -1,0 +1,12 @@
+cd .. && checkpatch.pl -f src/*.c
+/bin/sh: 1: checkpatch.pl: not found
+make: [Makefile:22: lint] Error 127 (ignored)
+cd .. && cpplint --recursive src/
+Done processing src/cmd.c
+Done processing src/cmd.h
+Done processing src/main.c
+Done processing src/utils.c
+Done processing src/utils.h
+cd .. && shellcheck checker/*.sh
+cd .. && shellcheck tests/*.sh
+cd .. && shellcheck tests/_test/*.sh
